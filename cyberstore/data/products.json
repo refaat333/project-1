@@ -1,0 +1,63 @@
+[
+  {
+    "id": 1,
+    "slug": "cyber-basics-101",
+    "title": "أساسيات الأمن السيبراني 101",
+    "type": "course",
+    "price": 39.0,
+    "short": "دورة تمهيدية لتأمين حساباتك وأجهزتك بخطوات عملية.",
+    "content": "منهج عملي: كلمات المرور، المصادقة الثنائية، النسخ الاحتياطي، التحديثات، الوعي بالتصيد.",
+    "includes": [
+      "5 وحدات فيديو",
+      "ملفات PDF",
+      "قائمة تحقق أمنية"
+    ],
+    "download": "downloads/cyber-basics-101.pdf",
+    "image": "assets/img/logo.svg"
+  },
+  {
+    "id": 2,
+    "slug": "phishing-defense-kit",
+    "title": "حزمة مكافحة التصيد",
+    "type": "ebook",
+    "price": 9.9,
+    "short": "دليل مبسط لاكتشاف رسائل التصيد والروابط الخبيثة.",
+    "content": "أمثلة واقعية، قائمة إشارات التحذير، تمارين قصيرة.",
+    "includes": [
+      "كتاب إلكتروني PDF",
+      "ملصق توعوي للطباعة"
+    ],
+    "download": "downloads/phishing-defense-kit.pdf",
+    "image": "assets/img/logo.svg"
+  },
+  {
+    "id": 3,
+    "slug": "privacy-cleanup",
+    "title": "جلسة تنظيف الخصوصية",
+    "type": "consultation",
+    "price": 59.0,
+    "short": "استشارة فردية لمدة 45 دقيقة لإزالة البيانات المكشوفة وتحسين الخصوصية.",
+    "content": "فحص إعدادات الحسابات، إزالة بيانات من مواقع التسويق، إعداد مدير كلمات مرور.",
+    "includes": [
+      "45 دقيقة عبر مكالمة",
+      "تقرير توصيات"
+    ],
+    "download": "",
+    "image": "assets/img/logo.svg"
+  },
+  {
+    "id": 4,
+    "slug": "kids-cyber-safety",
+    "title": "أمان الأطفال على الإنترنت",
+    "type": "course",
+    "price": 29.0,
+    "short": "للآباء والمربين: إعدادات الأمان والرقابة والحوارات المفتوحة.",
+    "content": "ضبط أدوات العائلة، قواعد المنزل الرقمية، إشارات الخطر.",
+    "includes": [
+      "3 وحدات فيديو",
+      "قوالب اتفاق الأسرة الرقمية"
+    ],
+    "download": "downloads/kids-cyber-safety.pdf",
+    "image": "assets/img/logo.svg"
+  }
+]
